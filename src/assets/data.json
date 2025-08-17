@@ -1,0 +1,92 @@
+[
+  {
+    "id": 1,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  },
+  {
+    "id": 2,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  },
+  {
+    "id": 3,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  },
+  {
+    "id": 4,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  },
+  {
+    "id": 5,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  },
+  {
+    "id": 6,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  },
+  {
+    "id": 7,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  },
+  {
+    "id": 8,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  },
+  {
+    "id": 9,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  },
+  {
+    "id": 10,
+    "image": "https://printmaketrim.com/cdn/shop/files/96.jpg?v=1695733409&width=1680",
+    "name": "FR-150",
+    "price": 200,
+    "clothType": "Cotton",
+    "description": "lorem lorem lorem lorem lorem lorem",
+    "width": 56
+  }
+]
